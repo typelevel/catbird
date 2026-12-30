@@ -2,7 +2,7 @@
 
 [![Build status](https://img.shields.io/github/workflow/status/typelevel/catbird/Continuous%20Integration.svg)](http://github.com/typelevel/catbird/actions)
 [![Coverage status](https://img.shields.io/codecov/c/github/typelevel/catbird/master.svg)](https://codecov.io/github/typelevel/catbird)
-[![Maven Central](https://img.shields.io/maven-central/v/org.typelevel.catbird/catbird-finagle_2.13.svg)](https://maven-badges.herokuapp.com/maven-central/org.typelevel.catbird/catbird-finagle_2.13)
+[![Maven Central](https://img.shields.io/maven-central/v/org.typelevel/catbird-finagle_2.13.svg)](https://central.sonatype.com/artifact/org.typelevel/catbird-finagle_2.13)
 
 This project provides [Cats](https://github.com/typelevel/cats) type class instances (and other useful
 Cats-related stuff) for various [Twitter Open Source](https://twitter.com/twitteross) Scala
